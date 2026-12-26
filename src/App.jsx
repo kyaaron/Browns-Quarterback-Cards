@@ -1,4 +1,4 @@
-import { QuarterbackCard } from "./components/QuarterbackCard"
+import { QuarterbackCard } from "./components/quarterbackCard"
 import { Header } from "./components/Header"
 import { Footer } from "./components/Footer"
 
