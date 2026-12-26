@@ -1,4 +1,6 @@
-import { QuarterbackCard } from "./components/quarterbackCard"
+import { QuarterbackCard } from "./components/QuarterbackCard"
+import { Header } from "./components/Header"
+import { Footer } from "./components/Footer"
 
 function App() {
 
@@ -301,7 +303,7 @@ function App() {
 
   return (
     <>
-      <h1>Cleveland Browns Quarterback Cards</h1>
+      <Header />
       <main>
         {quarterbacks.map(qb => (
           <QuarterbackCard 
@@ -311,6 +313,7 @@ function App() {
           />
         ))}
       </main>
+      <Footer />
     </>
   )
 }
