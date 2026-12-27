@@ -15,98 +15,98 @@ function App() {
     {
       id: 2,
       name: "Tim Couch",
-      img: "public/images/tim-couch.jpg",
+      img: "/images/tim-couch.jpg",
       years: "1999 to 2003",
       description: "Couch was the first overall pick in the 1999 NFL Draft, the Browns' first selection of their expansion era."
     },
     {
     id: 3,
     name: "Doug Pederson",
-    img: "public/images/doug-pederson.jpeg",
+    img: "/images/doug-pederson.jpeg",
     years: "2000",
     description: "Pederson later coached the Philadelphia Eagles to their first Super Bowl title."
   },
     {
       id: 4,
       name: "Spergon Wynn",
-      img: "public/images/spergon-wynn.jpeg",
+      img: "/images/spergon-wynn.jpeg",
       years: "2000",
       description: "Wynn was drafted in the sixth round in 2000, 16 picks ahead of Tom Brady."
     },
     {
       id: 5,
       name: "Kelly Holcomb",
-      img: "public/images/kelly-holcomb.jpeg",
+      img: "/images/kelly-holcomb.jpeg",
       years: "2002 to 2004",
       description: "Holcomb threw for 429 yards in a playoff game against the Steelers in January 2003."
     },
     {
       id: 6,
       name: "Jeff Garcia",
-      img: "public/images/jeff-garcia.jpeg",
+      img: "/images/jeff-garcia.jpeg",
       years: "2004",
       description: "Garcia starred for the CFL's Calgary Stampeders before reaching the NFL."
     },
     {
       id: 7,
       name: "Luke McCown",
-      img: "public/images/luke-mccown.jpeg",
+      img: "/images/luke-mccown.jpeg",
       years: "2004",
       description: "Luke is the younger brother of Josh McCown, who also started at quarterback for the Browns."
     },
     {
       id: 8,
       name: "Trent Dilfer",
-      img: "public/images/trent-dilfer.jpeg",
+      img: "/images/trent-dilfer.jpeg",
       years: "2005",
       description: "Dilfer won Super Bowl XXXV as the starting quarterback of the Baltimore Ravens."
     },
     {
       id: 9,
       name: "Charlie Frye",
-      img: "public/images/charlie-frye.webp",
+      img: "/images/charlie-frye.webp",
       years: "2005 to 2007",
       description: "Frye is an Ohio native who played his college football at Akron."
     },
     {
       id: 10,
       name: "Derek Anderson",
-      img: "public/images/derek-anderson.jpeg",
+      img: "/images/derek-anderson.jpeg",
       years: "2006 to 2009",
       description: "Anderson earned a Pro Bowl selection for his 2007 season with the Browns."
     },
     {
       id: 11,
       name: "Brady Quinn",
-      img: "public/images/brady-quinn.jpg",
+      img: "/images/brady-quinn.jpg",
       years: "2008 to 2009",
       description: "Quinn grew up in Dublin, Ohio, as a Browns fan."
     },
     {
       id: 12,
       name: "Ken Dorsey",
-      img: "public/images/ken-dorsey.jpeg",
+      img: "/images/ken-dorsey.jpeg",
       years: "2008",
       description: "Dorsey quarterbacked the Miami Hurricanes to the national championship for the 2001 season."
     },
     {
       id: 13,
       name: "Bruce Gradkowski",
-      img: "public/images/bruce-gradkowski.jpeg",
+      img: "/images/bruce-gradkowski.jpeg",
       years: "2008",
       description: "Gradkowski is a Pittsburgh native who played college football at Toledo."
     },
     {
       id: 14,
       name: "Jake Delhomme",
-      img: "public/images/jake-delhomme.jpg",
+      img: "/images/jake-delhomme.jpg",
       years: "2010",
       description: "Delhomme led the Carolina Panthers to Super Bowl XXXVIII."
     },
     {
       id: 15,
       name: "Seneca Wallace",
-      img: "public/images/seneca-wallace.jpeg",
+      img: "/images/seneca-wallace.jpeg",
       years: "2010 to 2011",
       description: "Wallace once lined up at wide receiver for Seattle and made a memorable catch in the playoffs."
     },
