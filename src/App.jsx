@@ -8,7 +8,7 @@ function App() {
     {
       id: 1,
       name: "Ty Detmer",
-      img: "public/images/brady-quinn.jpg",
+      img: "/public/images/ty-detmer.jpeg",
       years: "1999",
       description: "Detmer won the 1990 Heisman Trophy while playing at BYU."
     },
