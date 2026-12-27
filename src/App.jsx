@@ -113,189 +113,189 @@ function App() {
     {
       id: 16,
       name: "Colt McCoy",
-      img: "src/assets/images/colt-mccoy.jpeg",
+      img: "/images/colt-mccoy.jpeg",
       years: "2010 to 2011",
       description: "McCoy left Texas with what was then the record for most wins by an FBS quarterback."
     },
     {
       id: 17,
       name: "Brandon Weeden",
-      img: "src/assets/images/brandon-weeden.jpeg",
+      img: "/images/brandon-weeden.jpeg",
       years: "2012 to 2013",
       description: "Weeden was a minor league pitcher before playing quarterback at Oklahoma State."
     },
     {
       id: 18,
       name: "Thaddeus Lewis",
-      img: "src/assets/images/thaddeus-lewis.jpeg",
+      img: "/images/thad-lewis.jpeg",
       years: "2012",
       description: "Lewis was a four-year starter at Duke."
     },
     {
       id: 19,
       name: "Brian Hoyer",
-      img: "src/assets/images/brian-hoyer.jpeg",
+      img: "/images/brian-hoyer.jpg",
       years: "2013 to 2014",
       description: "Hoyer is a Cleveland native who played at St. Ignatius High School."
     },
     {
       id: 20,
       name: "Jason Campbell",
-      img: "src/assets/images/jason-campbell.jpeg",
+      img: "/images/jason-campbell.jpeg",
       years: "2013",
       description: "Campbell led Auburn to an undefeated season in 2004."
     },
     {
       id: 21,
       name: "Johnny Manziel",
-      img: "",
+      img: "/images/johnny-manziel.jpeg",
       years: "2014 to 2015",
-      description: "Manziel was the first freshman to win the Heisman Trophy."
+      description: "Still blames Cleveland for self-inflected troubles."
     },
     {
       id: 22,
       name: "Connor Shaw",
-      img: "",
+      img: "/images/connor-shaw.jpeg",
       years: "2014",
       description: "Shaw never lost a home game as South Carolina's starting quarterback."
     },
     {
       id: 23,
       name: "Josh McCown",
-      img: "",
+      img: "/images/josh-mccown.jpeg",
       years: "2015 to 2016",
       description: "McCown spent part of 2019 coaching high school football in North Carolina before returning to the NFL."
     },
     {
       id: 24,
       name: "Austin Davis",
-      img: "",
+      img: "/images/austin-davis.jpeg",
       years: "2015",
       description: "Davis began his college career at Southern Miss as a walk-on."
     },
     {
       id: 25,
       name: "Robert Griffin III",
-      img: "",
+      img: "/images/robert-griffin-iii.jpeg",
       years: "2016",
       description: "Griffin was also an All-American hurdler at Baylor."
     },
     {
       id: 26,
       name: "Cody Kessler",
-      img: "",
+      img: "/images/cody-kessler.jpeg",
       years: "2016",
       description: "Kessler threw 39 touchdown passes for USC in 2014."
     },
     {
       id: 27,
       name: "DeShone Kizer",
-      img: "",
+      img: "/images/deshone-kizer.jpeg",
       years: "2017",
       description: "Kizer is a Toledo, Ohio, native who played college football at Notre Dame."
     },
     {
       id: 28,
       name: "Kevin Hogan",
-      img: "",
+      img: "/images/kevin-hogan.jpeg",
       years: "2017",
       description: "Hogan started three Rose Bowls during his career at Stanford."
     },
     {
       id: 29,
       name: "Tyrod Taylor",
-      img: "",
+      img: "/images/tyrod-taylor.jpeg",
       years: "2018",
       description: "Taylor left Virginia Tech as the winningest quarterback in school history."
     },
     {
       id: 30,
       name: "Baker Mayfield",
-      img: "",
+      img: "/images/baker-mayfield.jpeg",
       years: "2018 to 2021",
-      description: "Mayfield went from college walk-on to Heisman Trophy winner and first overall draft pick."
+      description: "Apparently didn't play 'meaningful games' in Cleveland"
     },
     {
       id: 31,
       name: "Case Keenum",
-      img: "",
+      img: "/images/case-keenum.jpeg",
       years: "2021",
       description: "Keenum threw the famous \"Minneapolis Miracle\" pass for the Vikings."
     },
     {
       id: 32,
       name: "Nick Mullens",
-      img: "",
+      img: "/images/nick-mullens.jpeg",
       years: "2021",
       description: "Mullens broke some of Brett Favre's passing records at Southern Miss."
     },
     {
       id: 33,
       name: "Jacoby Brissett",
-      img: "",
+      img: "/images/jacoby-brissett.jpeg",
       years: "2022",
       description: "Brissett began his college career at Florida before transferring to NC State."
     },
     {
       id: 34,
       name: "Deshaun Watson",
-      img: "",
+      img: "/images/deshaun-watson.jpeg",
       years: "2022 to 2026",
-      description: "Watson led Clemson to the national championship for the 2016 season."
+      description: "Played only 29 games in five years with one of the worst contracts in NFL history."
     },
     {
       id: 35,
       name: "Dorian Thompson-Robinson",
-      img: "",
+      img: "/images/dtr.jpeg",
       years: "2023 to 2024",
       description: "Thompson-Robinson spent five seasons as UCLA's quarterback."
     },
     {
       id: 36,
       name: "P.J. Walker",
-      img: "",
+      img: "/images/pj-walker.jpeg",
       years: "2023",
       description: "Walker was a standout for the XFL's Houston Roughnecks in 2020."
     },
     {
       id: 37,
       name: "Joe Flacco",
-      img: "",
+      img: "/images/joe-flacco.jpeg",
       years: "2023, 2025",
       description: "Flacco was named Most Valuable Player of Super Bowl XLVII."
     },
     {
       id: 38,
       name: "Jeff Driskel",
-      img: "",
+      img: "/images/jeff-driskel.jpeg",
       years: "2023",
       description: "Driskel was drafted by the Boston Red Sox despite not playing college baseball."
     },
     {
       id: 39,
       name: "Jameis Winston",
-      img: "",
+      img: "/images/jameis-winston.jpeg",
       years: "2024",
       description: "Winston won the 2013 Heisman Trophy as a redshirt freshman at Florida State."
     },
     {
       id: 40,
       name: "Bailey Zappe",
-      img: "",
+      img: "/images/bailey-zappe.jpeg",
       years: "2024",
       description: "Zappe set FBS single-season records for passing yards and touchdown passes at Western Kentucky."
     },
     {
       id: 41,
       name: "Dillon Gabriel",
-      img: "",
+      img: "/images/dillon-gabriel.jpeg",
       years: "2025 to Present",
       description: "Gabriel played college football at UCF, Oklahoma, and Oregon."
     },
     {
       id: 42,
       name: "Shedeur Sanders",
-      img: "",
+      img: "/images/shedeur-sanders.webp",
       years: "2025 to Present",
       description: "Sanders is the son of Pro Football Hall of Famer Deion Sanders."
     }
