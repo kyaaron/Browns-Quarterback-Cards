@@ -1,6 +1,6 @@
 # Cleveland Browns Quarterback Cards App
 
-This is a webpage built on React and Vite to display cards for every Browns starting quarterback since 1999.
+This is a webpage built on React and Vite to display cards for every Browns starting quarterback since 1999. **No AI was used on this project.**
 
 ## Project stack
 - React
